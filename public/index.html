@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="description" content="IntraSocial — your company's community, all in one place." />
+  <title>IntraSocial — Your company community</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('intrasocial-theme');
+        if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch {}
+    })();
+  </script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm13 10v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9m-8 12a2 2 0 0 0 4 0"/></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 13v-2Zm0 2v5a2 2 0 0 0 2 2h2l2-5m10-7a3 3 0 0 1 0 8"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.4.8l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.4-.8l-1.7.7-1.4-2.4 1.4-1.1a7 7 0 0 1 0-1.7l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.4-.8l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.4.8l1.7-.7 1.4 2.4-1.4 1.1a7 7 0 0 1 0 1.7Z" transform="translate(-1 -1)"/></symbol>
+    <symbol id="i-log-out" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4m7 14 5-5-5-5m5 5H9"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14m-7-7h14"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></symbol>
+    <symbol id="i-paperclip" viewBox="0 0 24 24"><path d="m21.4 11.1-8.5 8.5a6 6 0 0 1-8.5-8.5l9.2-9.2a4 4 0 0 1 5.7 5.7l-9.2 9.2a2 2 0 0 1-2.8-2.8l8.5-8.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m20 6-11 11-5-5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-trending" viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4m14-7-5-5-5 5m5-5v12"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-15.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-15.07 7.07 1.41-1.41m11.32-11.32 1.41-1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></symbol>
+  </svg>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="IntraSocial home"><span class="brand-mark"><svg><use href="#i-users"/></svg></span><span class="brand-name">intra<span>social</span></span></a>
+      <div class="workspace-switch"><div class="workspace-icon">N</div><div class="workspace-copy"><strong>Northstar Studio</strong><span>248 members · Pro</span></div><svg class="icon tiny"><use href="#i-chevron-down"/></svg></div>
+      <div class="sidebar-scroll">
+        <div class="nav-label">WORKSPACE</div>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <button class="nav-item active" data-page="dashboard"><svg class="icon"><use href="#i-grid"/></svg><span>Dashboard</span></button>
+          <button class="nav-item" data-page="feed"><svg class="icon"><use href="#i-users"/></svg><span>Social feed</span><span class="nav-count">3</span></button>
+          <button class="nav-item" data-page="explore"><svg class="icon"><use href="#i-compass"/></svg><span>Explore</span></button>
+          <button class="nav-item" data-page="gallery"><svg class="icon"><use href="#i-image"/></svg><span>Photo gallery</span></button>
+          <button class="nav-item" data-page="messages"><svg class="icon"><use href="#i-message"/></svg><span>Messages</span><span class="nav-count">2</span></button>
+          <button class="nav-item" data-page="notifications"><svg class="icon"><use href="#i-bell"/></svg><span>Notifications</span><span class="notification-dot"></span></button>
+          <button class="nav-item" data-page="announcements"><svg class="icon"><use href="#i-megaphone"/></svg><span>Announcements</span></button>
+        </nav>
+        <div class="nav-label nav-label-spaced">PERSONAL</div>
+        <nav class="primary-nav" aria-label="Personal navigation">
+          <button class="nav-item" data-page="profile"><svg class="icon"><use href="#i-user"/></svg><span>My profile</span></button>
+          <button class="nav-item" data-page="settings"><svg class="icon"><use href="#i-settings"/></svg><span>Settings</span></button>
+        </nav>
+      </div>
+      <div class="sidebar-bottom"><button class="nav-item" id="adminNav"><svg class="icon"><use href="#i-settings"/></svg><span>Admin dashboard</span></button><div class="sidebar-help"><div class="help-icon">?</div><div><strong>Need a hand?</strong><span>Visit our help center</span></div><svg class="icon tiny"><use href="#i-chevron"/></svg></div><button class="user-switcher" id="profileSwitcher"><img class="avatar" src="https://i.pravatar.cc/96?img=47" alt=""/><span class="user-switch-copy"><strong>Alex Morgan</strong><small>Product Designer</small></span><svg class="icon tiny"><use href="#i-more"/></svg></button></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar"><button class="icon-button mobile-menu" id="mobileMenu" aria-label="Open menu"><span class="hamburger"></span></button><div class="breadcrumb"><span>Workspace</span><svg class="icon tiny"><use href="#i-chevron"/></svg><strong id="breadcrumbPage">Dashboard</strong></div><label class="global-search"><svg class="icon"><use href="#i-search"/></svg><input id="globalSearch" type="search" placeholder="Search posts, people, topics..."/><kbd>⌘ K</kbd></label><div class="topbar-actions"><button class="icon-button theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode"><svg class="icon icon-sun"><use href="#i-sun"/></svg><svg class="icon icon-moon"><use href="#i-moon"/></svg></button><button class="icon-button top-action" data-page="messages" aria-label="Messages"><svg class="icon"><use href="#i-message"/></svg></button><button class="icon-button top-action" id="topNotifications" aria-label="Notifications"><svg class="icon"><use href="#i-bell"/></svg><span class="count-badge">4</span></button><span class="topbar-divider"></span><button class="top-user" id="topProfile"><img class="avatar" src="https://i.pravatar.cc/96?img=47" alt=""/><span><strong>Alex Morgan</strong><small>Product Designer</small></span><svg class="icon tiny"><use href="#i-chevron-down"/></svg></button></div></header>
+      <div class="page-content" id="pageContent" aria-live="polite"></div>
+      <nav class="mobile-bottom-nav" aria-label="Mobile navigation"><button class="mobile-nav-item active" data-page="dashboard"><svg class="icon"><use href="#i-grid"/></svg><span>Home</span></button><button class="mobile-nav-item" data-page="feed"><svg class="icon"><use href="#i-users"/></svg><span>Feed</span></button><button class="mobile-create" id="mobileCreate" aria-label="Create post"><svg class="icon"><use href="#i-plus"/></svg></button><button class="mobile-nav-item" data-page="messages"><svg class="icon"><use href="#i-message"/></svg><span>Chat</span></button><button class="mobile-nav-item" data-page="profile"><svg class="icon"><use href="#i-user"/></svg><span>Profile</span></button></nav>
+    </main>
+  </div>
+  <div class="sidebar-scrim" id="sidebarScrim"></div>
+  <div class="modal-backdrop" id="modalBackdrop" hidden><section class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></section></div>
+  <div class="lightbox" id="lightbox" hidden><button class="lightbox-close" aria-label="Close"><svg class="icon"><use href="#i-x"/></svg></button><button class="lightbox-prev" aria-label="Previous photo"><svg class="icon"><use href="#i-chevron"/></svg></button><figure><img src="" alt=""/><figcaption></figcaption></figure><button class="lightbox-next" aria-label="Next photo"><svg class="icon"><use href="#i-chevron"/></svg></button><div class="lightbox-count"></div></div>
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
